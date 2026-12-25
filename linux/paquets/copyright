@@ -1,0 +1,7 @@
+Passerelle, version Linux.
+Auteur : CyberLex
+Code écrit pour ce projet à partir de normes et de documentations publiques. Aucun code, dessin ni fichier d'un autre logiciel n'est inclus.
+Le projet n'a pas encore choisi de licence de diffusion : usage personnel par son auteur.
+
+Les programmes et bibliothèques utilisés (GTK, VTE, OpenSSH, curl, FreeRDP, gtk-vnc, Mosh, Noto Color Emoji…) ne sont pas dans ce paquet.
+Ils viennent de votre distribution, sous leurs propres licences.

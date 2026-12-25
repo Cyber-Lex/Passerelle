@@ -1,0 +1,7 @@
+#!/usr/bin/python3 -EsB
+import os, sys
+here = os.path.dirname(os.path.dirname(os.path.realpath(__file__)))
+# Installé : /usr/share/passerelle/passerelle ; dossier du projet : à côté de bin/.
+sys.path.insert(0, next(p for p in (os.path.join(here, "share", "passerelle"), here) if os.path.isdir(os.path.join(p, "passerelle"))))
+from passerelle.__main__ import main
+main()
