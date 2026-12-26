@@ -105,5 +105,3 @@ La version Linux a été essayée sur Debian 11 à 13, Ubuntu 22.04 à 26.04, Fe
 ## Licence
 
 Aucune licence n'est encore choisie : tous droits réservés. Les composants tiers gardent la leur : FreeRDP (Apache-2.0), SwiftTerm (MIT), TigerVNC (GPL-2), X.Org (type MIT).
-
-Passerelle est un projet indépendant, sans lien avec Mobatek ni MobaXterm.
