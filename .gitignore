@@ -1,0 +1,36 @@
+# Compilation et paquets
+target/
+dist/
+/vendor/
+paquets/windows/*.exe
+
+# Clés, certificats et réglages privés
+.passerelle-*
+*.pem
+*.key
+*.p12
+*.pfx
+*.cer
+*.crt
+*.der
+*.keychain*
+*.mobileprovision
+id_*
+known_hosts*
+.env*
+
+# Données de l'application
+sessions*.json
+!crates/coeur/tests/sessions-0.10.json
+*.mxtsessions
+MobaXterm.ini
+*.rdp
+
+# Fichiers provisoires
+*.tmp
+*.log
+*.bak
+*~
+.DS_Store
+.idea/
+.vscode/

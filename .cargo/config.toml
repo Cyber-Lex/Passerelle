@@ -1,0 +1,9 @@
+# Un seul fichier .exe, sans « Visual C++ Redistributable » à installer.
+[target.'cfg(all(windows, target_env = "msvc"))']
+rustflags = ["-C", "target-feature=+crt-static"]
+
+[env]
+# Cryptographie en assembleur sans installer NASM.
+AWS_LC_SYS_PREBUILT_NASM = "1"
+# Le codec Opus doit suivre le choix ci-dessus, que sa construction ignore sinon.
+CMAKE_TOOLCHAIN_FILE_x86_64_pc_windows_msvc = { value = ".cargo/windows.cmake", relative = true }

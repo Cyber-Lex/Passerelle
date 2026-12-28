@@ -1,0 +1,22 @@
+[package]
+name = "systeme"
+description = "Ce qui change d'un système à l'autre : dossiers, polices, trousseau"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+publish.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+directories = "6.0.0"
+keyring = "4.2.0"
+
+[target.'cfg(target_os = "linux")'.dependencies]
+secret-service = "5"
+
+[target.'cfg(windows)'.dependencies]
+# Pour lire les mots de passe de la 0.10, rangés sous un autre nom.
+keyring-core = "1"
+windows-sys = { version = "0.61", features = ["Win32_UI_Input_KeyboardAndMouse"] }
