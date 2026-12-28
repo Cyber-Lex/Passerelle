@@ -102,7 +102,3 @@ Tests et fabrication des paquets : [Construire](docs/CONSTRUIRE.md).
 ## Auteur
 
 **Cyber-Lex** — [@Cyber-Lex](https://github.com/Cyber-Lex)
-
-## Licence
-
-Aucune licence n'est encore choisie : tous droits réservés. Les composants tiers gardent la leur : bibliothèques Rust ([liste et textes](paquets/licences/LICENCES-TIERCES.txt)), police d'emojis (OFL-1.1), et, dans la version Mac, TigerVNC (GPL-2) et X.Org (type MIT), dont les sources accompagnent chaque version publiée.
