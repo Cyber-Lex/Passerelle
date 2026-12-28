@@ -20,7 +20,7 @@
 
 ![Accueil de Passerelle](assets/accueil.png)
 
-La version 0.20 est une réécriture complète en Rust : un seul code pour macOS, Linux et Windows, sans Python, GTK ni FreeRDP à installer. Elle reprend les sessions de la 0.10. Voir le [journal des versions](CHANGELOG.md).
+La version 0.20 est une réécriture complète en Rust : un seul code pour macOS, Linux et Windows, sans Python, GTK ni FreeRDP à installer. Elle reprend les sessions de la 0.10.
 
 ## Télécharger
 
@@ -79,8 +79,6 @@ Détails et limites connues : [Architecture](docs/ARCHITECTURE.md#sécurité).
 cargo run --release -p application
 ```
 
-Tests et fabrication des paquets : [Construire](docs/CONSTRUIRE.md).
-
 ## Architecture
 
 | Dossier | Contenu |
@@ -94,11 +92,12 @@ Tests et fabrication des paquets : [Construire](docs/CONSTRUIRE.md).
 ## Documentation
 
 - [Installation](docs/INSTALLATION.md)
-- [Construire](docs/CONSTRUIRE.md)
 - [Architecture](docs/ARCHITECTURE.md)
-- [Journal des versions](CHANGELOG.md)
-- [Reste à faire et à essayer](BACKLOG.md)
 
 ## Auteur
 
 **Cyber-Lex** — [@Cyber-Lex](https://github.com/Cyber-Lex)
+
+## Licences tierces
+
+Bibliothèques Rust ([liste et textes](paquets/licences/LICENCES-TIERCES.txt)), police d'emojis (OFL-1.1) et, dans la version Mac, TigerVNC (GPL-2) et X.Org (type MIT), dont les sources accompagnent chaque version publiée.
