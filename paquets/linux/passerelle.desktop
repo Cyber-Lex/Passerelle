@@ -1,0 +1,14 @@
+[Desktop Entry]
+Type=Application
+Name=Passerelle
+GenericName=Terminal et connexions distantes
+GenericName[en]=Terminal and remote connections
+Comment=SSH, SFTP, RDP, VNC, Telnet, FTP et S3 dans une seule fenêtre
+Comment[en]=SSH, SFTP, RDP, VNC, Telnet, FTP and S3 in one window
+Exec=passerelle
+Icon=passerelle
+Terminal=false
+Categories=Network;RemoteAccess;TerminalEmulator;System;
+Keywords=ssh;sftp;rdp;vnc;telnet;ftp;s3;terminal;distant;
+StartupWMClass=passerelle
+StartupNotify=true

@@ -1,0 +1,21 @@
+Passerelle, version Linux.
+Auteur : Cyber-Lex
+
+Installation
+  Debian, Ubuntu, Mint…     sudo apt install ./passerelle_*.deb
+  Fedora, RHEL 9…           sudo dnf install ./passerelle-*.rpm
+  openSUSE                  sudo zypper install --allow-unsigned-rpm ./passerelle-*.rpm
+  Arch et les autres        décompresser l'archive .tar.gz, puis sudo ./installer.sh
+Demande la glibc 2.31 ou plus récente : Alpine et les systèmes musl ne sont pas pris en charge.
+
+Données
+  Sessions et réglages : ~/.local/share/Passerelle 0.20
+  Mots de passe : trousseau du bureau (GNOME Keyring, KWallet ou un autre service compatible Secret Service)
+  Au premier lancement, les sessions de la version 0.10 sont copiées. Ses fichiers ne sont que lus.
+
+Facultatif
+  libopenh264 : images H.264 des bureaux Windows. Sans elle, un autre codec est employé.
+  mosh : sessions Mosh.
+
+Code écrit pour ce projet à partir de normes et de documentations publiques.
+Aucun code, dessin ni fichier d'un autre logiciel de terminal n'est inclus.

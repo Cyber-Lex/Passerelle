@@ -1,0 +1,24 @@
+Passerelle, version Windows.
+Auteur : Cyber-Lex
+
+Installation
+  Windows 10 ou 11, 64 bits ; fonctionne aussi sur un PC ARM, par l'émulation de Windows.
+  Ouvrez Passerelle-VERSION-windows.exe. Aucun droit d'administrateur n'est demandé.
+  Si Windows affiche « Windows a protégé votre ordinateur » : Informations complémentaires, puis Exécuter quand même.
+  Le programme n'est pas signé, un certificat d'éditeur étant payant : comparez son empreinte avec le fichier .sha256
+  par la commande PowerShell Get-FileHash.
+  La version 0.10, si elle est installée, est remplacée. Installation sans question : ajouter /S.
+
+Données
+  Sessions et réglages : %LOCALAPPDATA%\Passerelle 0.20
+  Mots de passe : Gestionnaire d'identification de Windows
+  Au premier lancement, les sessions de la version 0.10 sont copiées. Ses fichiers ne sont que lus.
+  La désinstallation conserve les sessions.
+
+Facultatif
+  VcXsrv : programmes graphiques distants (X11). Passerelle le démarre d'elle-même.
+  Service « OpenSSH Authentication Agent » de Windows : agent SSH.
+Mosh n'est pas disponible sous Windows.
+
+Code écrit pour ce projet à partir de normes et de documentations publiques.
+Aucun code, dessin ni fichier d'un autre logiciel de terminal n'est inclus.
