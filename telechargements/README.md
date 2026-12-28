@@ -2,10 +2,10 @@
 
 | Système | Fichier |
 |---|---|
-| macOS 26, puce Apple | [Passerelle-0.10.dmg](https://github.com/Cyber-Lex/Passerelle/raw/main/telechargements/Passerelle-0.10.dmg) |
-| Debian, Ubuntu, Mint… | [passerelle_0.10_all.deb](https://github.com/Cyber-Lex/Passerelle/raw/main/telechargements/passerelle_0.10_all.deb) |
-| Fedora, openSUSE | [passerelle-0.10-1.noarch.rpm](https://github.com/Cyber-Lex/Passerelle/raw/main/telechargements/passerelle-0.10-1.noarch.rpm) |
-| Arch, Alpine et les autres Linux | [passerelle-0.10-linux.tar.gz](https://github.com/Cyber-Lex/Passerelle/raw/main/telechargements/passerelle-0.10-linux.tar.gz) |
+| macOS 26, puce Apple | [Passerelle-0.10.dmg](https://github.com/Cyber-Lex/Passerelle/raw/v0.10/telechargements/Passerelle-0.10.dmg) |
+| Debian, Ubuntu, Mint… | [passerelle_0.10_all.deb](https://github.com/Cyber-Lex/Passerelle/raw/v0.10/telechargements/passerelle_0.10_all.deb) |
+| Fedora, openSUSE | [passerelle-0.10-1.noarch.rpm](https://github.com/Cyber-Lex/Passerelle/raw/v0.10/telechargements/passerelle-0.10-1.noarch.rpm) |
+| Arch, Alpine et les autres Linux | [passerelle-0.10-linux.tar.gz](https://github.com/Cyber-Lex/Passerelle/raw/v0.10/telechargements/passerelle-0.10-linux.tar.gz) |
 
 ## macOS
 
@@ -15,27 +15,27 @@
 ## Debian, Ubuntu, Mint…
 
 ```bash
-curl -LO https://github.com/Cyber-Lex/Passerelle/raw/main/telechargements/passerelle_0.10_all.deb
+curl -LO https://github.com/Cyber-Lex/Passerelle/raw/v0.10/telechargements/passerelle_0.10_all.deb
 sudo apt install ./passerelle_0.10_all.deb
 ```
 
 ## Fedora
 
 ```bash
-sudo dnf install https://github.com/Cyber-Lex/Passerelle/raw/main/telechargements/passerelle-0.10-1.noarch.rpm
+sudo dnf install https://github.com/Cyber-Lex/Passerelle/raw/v0.10/telechargements/passerelle-0.10-1.noarch.rpm
 ```
 
 ## openSUSE
 
 ```bash
-curl -LO https://github.com/Cyber-Lex/Passerelle/raw/main/telechargements/passerelle-0.10-1.noarch.rpm
+curl -LO https://github.com/Cyber-Lex/Passerelle/raw/v0.10/telechargements/passerelle-0.10-1.noarch.rpm
 sudo zypper install --allow-unsigned-rpm ./passerelle-0.10-1.noarch.rpm
 ```
 
 ## Arch, Alpine et les autres Linux
 
 ```bash
-curl -LO https://github.com/Cyber-Lex/Passerelle/raw/main/telechargements/passerelle-0.10-linux.tar.gz
+curl -LO https://github.com/Cyber-Lex/Passerelle/raw/v0.10/telechargements/passerelle-0.10-linux.tar.gz
 tar xf passerelle-0.10-linux.tar.gz
 cd passerelle-0.10-linux
 sudo ./installer.sh
